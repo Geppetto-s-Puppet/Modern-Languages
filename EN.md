@@ -493,7 +493,7 @@ wtf / wth（what the fuck / what the hell）：なんだよこれ（wtf は汚�
 ffs（for fuck's sake）：ふざけんな（汚）
 time to pick it up：ペース上げるぞ
 you're halfway done：折り返しだ
-c9：Cloud9 というプロチームの名前から。目標から離れてしまうミスのこと ※元の記事の説明は逆の意味になっていた
+c9：Cloud9 というプロチームが試合で目標地点を全員離れてしまったことから。「C9するな」＝目標から離れるな、という注意で使う
 cracked him：（敵の）アーマーを割った
 pew pew：撃つ音
 kobe：投げ物がきれいに当たったときの掛け声（バスケのコービー選手から）
