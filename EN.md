@@ -276,6 +276,9 @@ it's coming!：来るぞ！
 help me!：助けて！
 run!：逃げろ！
 dodge!：避けろ！
+what are you doing?!：何してんだよ！（ただの質問「何してるの？」にもなる）
+aaaahhh!：あああー！（叫び声。いつでも使える）
+let's go hunting!：狩り行こうぜ！ ※元の記事の Let's go HUNT!!! でも勢いで通じる
 I'm gonna die :(：死ぬ〜（:( は悲しい顔の顔文字）
 I'm poisoned!：毒くらった！
 we're doomed：終わった…（絶体絶命）
@@ -337,6 +340,7 @@ shortcut：近道（let's take a shortcut）
 found it!：見つけた！
 find the key / let's go find the 〇〇：鍵を探そう / 〇〇を探しに行こう
 unlock the code：（ギミックの）ロックを解除する
+move the machine：その機械（乗り物）を動かして（move the machine and go to 〇〇）
 we have to destroy that!：あれを壊さないと！
 talk to that character：そのキャラに話しかけて
 I'll catch up!：あとで追いつく！
@@ -355,6 +359,7 @@ do you have potions?：回復薬ある？
 what item do you want? ：何のアイテムがほしい？ ※元の記事の what item you want to get? は語順が崩れている
 round and round：ぐるぐる回る ※「周回」は farm / grind の方が普通
 I want to save first：先にセーブしたい
+I want to reach level 〇：レベル〇まで上げたい
 for a warm-up：肩慣らしに（let's warm up first）
 I got the hang of it：コツをつかんだ ※元の記事の I got a point は「一理ある」の意味になる
 I forgot how to play：操作を忘れた
@@ -464,8 +469,11 @@ lawl：lol と同じ（ふざけた書き方）
 lmao（laughing my ass off）：爆笑（汚）
 rofl（rolling on the floor laughing）：床を転げ回るほど笑う
 roflmao：rofl ＋ lmao（汚）
+lmso（laughing my socks off）：靴下が脱げるほど笑う（lmao の汚くない版）
 XD：横向きの笑い顔
 :( ：悲しい顔
+😀 / 🙁：笑顔 / しょんぼり
+err（error）：エラー。または「えーと」というためらいの声
 omg（oh my god）：やばい
 eek：きゃー
 grr：うー（イライラ）
