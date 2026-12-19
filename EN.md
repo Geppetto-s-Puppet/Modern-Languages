@@ -587,3 +587,38 @@ dedicated server：専用サーバー（ゲーム本体を立ち上げずにサ�
 listen server：ホストのゲームがそのままサーバーになる方式
 C/S（client-server）：クライアント・サーバー方式
 P2P（peer to peer）：プレイヤー同士が直接つながる方式
+
+
+ゲーム仲間との会話で出てきた英語（12/20 追加）
+※マスターのメモをもとに、Claude が自分の言葉で書き直して説明を足した
+
+■ leg meta（タルコフで外国人が言っていた）
+足を狙って倒す戦法のこと。Escape from Tarkov には足の防具がないので、足なら安い弾でも確実にダメージが通る。足の体力を削り切ると、そのあとのダメージが体の他の部位に回るので、結果的に早く倒せる（Tarkov Wiki で確認）
+meta は「今いちばん強い戦術」。leg meta ＝「足撃ちが最強」という意味で、〇〇 meta の形でいろいろ使える
+
+■ one second, I'm in the battle rn
+「ちょっと待って、今戦闘中」
+- one second：ちょっと待って。早口だと最後の d がほとんど聞こえず「ワンセカン」→「ワンサゲン」のように聞こえる
+  - マスターは最初 once again（もう一度）と聞き間違えた。once again に「待って」の意味はない
+  - 同じ意味：one sec / wait a sec / gimme a sec（give me a second）/ hold on
+- rn：right now（今）の略。チャットでよく使う
+- 返事は OK, np（np ＝ no problem、大丈夫だよ）で十分
+- 細かく言うと、ネイティブは I'm in a fight / I'm in combat と言うことも多い。in the battle でも十分通じる
+
+■ deadlock
+- 普通の英語：お互い動けずに決着がつかない状態、膠着（The match is in a deadlock ＝ 試合が膠着してる）
+- ゲームの名前：Valve が作っている、ヒーローを選んで戦う三人称視点のシューター（MOBA の要素あり）
+- VALORANT のエージェント（キャラ）の名前でもある
+- ゲーム仲間に「Deadlock やる？」と言われたら、たぶんゲームの名前
+
+■ way too difficult
+「ムズすぎ」
+- too difficult：難しすぎる
+- way：too の前に付けて「はるかに、めちゃくちゃ」と強める
+- This boss is way too difficult ＝ このボス、ムズすぎだろ
+- 同じ形：way too hard / way too OP（強すぎ）/ way too expensive（高すぎ）
+
+■ I get bored easily
+「飽きっぽい、飽き性」のいちばん自然な言い方
+- get bored：飽きる / easily：すぐに
+- 別の言い方：I have a short attention span（集中が続かない）/ I lose interest quickly（すぐ興味をなくす）
