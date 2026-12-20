@@ -623,3 +623,25 @@ meta は「今いちばん効果的な戦術」という意味で、〇〇 meta 
 「飽きっぽい、飽き性」のいちばん自然な言い方
 - get bored：飽きる / easily：すぐに
 - 別の言い方：I have a short attention span（集中が続かない）/ I lose interest quickly（すぐ興味をなくす）
+
+
+Discord で外国人と話したときの記録（12/20 深夜）
+※相手の名前は伏せた。マスター（ごまふ）の発言を中心に、流れごと残す
+
+■ 流れ
+- マスター：hello / let's go back（戻ろうぜ）/ good / no no jk（いやいや冗談だよ）
+- 日本語も混ぜて相手に合わせた：こんにちは！ / あ、歌いたいなら良いよ / だいじょうぶだよ / たぶん / ある
+- マスター：lesson1: let's say something!（レッスン1：何か言ってみよう！）← 先生役のボケ
+- マスター：how to beat Gojo（五条ってどうやって倒すの？）
+- 相手：wait min, I gotta charge my AirPods, it's so annoying（ちょっと待って、AirPods 充電しなきゃ、めんどくさい）
+- マスター：beat：たおす、やっつける（相手のために単語の意味を日本語で解説）
+- マスター：become Toji → become Gojo → become Goku → good idea → become Jesus → [SOLVED]
+  - 「五条を倒すには？」の答えを、トウジになれ → 五条本人になれ → 悟空になれ → いい考えだ → イエスになれ、とエスカレートさせて、最後に [SOLVED]（解決済み）で締めたのがウケた
+
+■ 言い方メモ
+- wait min → wait a min（a minute の略。a を省くのもチャットではよくある）
+- my airpod → my AirPods（左右セットなので複数形で言うのが普通）
+- how to beat Gojo → 文にするなら How do you beat Gojo?（チャットなら今のままで十分）
+- become Toji → 命令形なのでこれで正しい。ネイティブは just be Toji とも言う
+- [SOLVED]：掲示板やフォーラムで質問が解決したときにタイトルに付ける決まり文句。それを会話のオチに使ったのがうまい
+- w：日本語の「笑」。英語圏なら lol や lmao
